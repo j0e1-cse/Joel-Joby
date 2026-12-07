@@ -1,0 +1,6 @@
+{
+  "name": "Beyond the Boundary",
+  "description": "An interactive cricket life and career narrative RPG. One life. A thousand decisions. Countless possible legacies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

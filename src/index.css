@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Noto Sans Malayalam", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Malayalam", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  :root {
+    --canvas-bg: #0B121B;
+    --surface-card: #121B26;
+    --surface-elevated: #182331;
+    --ink-primary: #E8ECF2;
+    --ink-secondary: #A9B4C2;
+    --ink-muted: #7C8898;
+    --accent-gold: #C9A45C;
+    --accent-green: #3A7D5C;
+    --accent-alert: #C45B5B;
+    --hairline: #233041;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--canvas-bg);
+    color: var(--ink-primary);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
